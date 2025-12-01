@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}  
+    <link rel="stylesheet" href="{% static 'main.css' %}"> 
+</head>
+<body>
+    <h1>别笑，你也搞不定第二关喵~</h1>
+    <div class="mainenter">
+    <ul>     
+<li class="li">第1次尝试</li><div class="diyihangdiv">
+            <div class="diyihang">
+                <input type="text" placeholder="A" class="1KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="1KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="1KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="1KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="1KUANG5" maxlength="1">
+            </div>
+        </div>
+<li class="li">第2次尝试</li><div class="dierhangdiv">
+            <div class="dierhang">
+                <input type="text" placeholder="A" class="2KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="2KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="2KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="2KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="2KUANG5" maxlength="1">
+            </div>
+        </div>
+<li class="li">第3次尝试</li><div class="disanhangdiv">
+            <div class="disanhang">
+                <input type="text" placeholder="A" class="3KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="3KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="3KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="3KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="3KUANG5" maxlength="1">
+            </div>
+        </div>
+<li class="li">第4次尝试</li><div class="disihangdiv">
+            <div class="disihang">
+                <input type="text" placeholder="A" class="4KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="4KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="4KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="4KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="4KUANG5" maxlength="1">
+            </div>
+        </div>
+<li class="li">第5次尝试</li><div class="diwuhangdiv">
+            <div class="diwuhang">
+                <input type="text" placeholder="A" class="5KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="5KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="5KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="5KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="5KUANG5" maxlength="1">
+            </div>
+        </div>
+<li class="li">第6次尝试</li><div class="diliuhangdiv">
+            <div class="diliuhang">
+                <input type="text" placeholder="A" class="6KUANG1" maxlength="1">
+                <input type="text" placeholder="B" class="6KUANG2" maxlength="1">
+                <input type="text" placeholder="C" class="6KUANG3" maxlength="1">
+                <input type="text" placeholder="D" class="6KUANG4" maxlength="1">
+                <input type="text" placeholder="E" class="6KUANG5" maxlength="1">
+            </div>
+        </div>
+</ul>
+<div class="jianpan">
+        <div class="hang1">
+            <button class="btn">Q</button>
+            <button class="btn">W</button>
+            <button class="btn">E</button>
+            <button class="btn">R</button>
+            <button class="btn">T</button>
+            <button class="btn">Y</button>
+            <button class="btn">U</button>
+            <button class="btn">I</button>
+            <button class="btn">O</button>
+            <button class="btn">P</button>
+        </div>
+        <div class="hang2">
+            <button class="btn">A</button>
+            <button class="btn">S</button>
+            <button class="btn">D</button>
+            <button class="btn">F</button>
+            <button class="btn">G</button>
+            <button class="btn">H</button>
+            <button class="btn">J</button>
+            <button class="btn">K</button>
+            <button class="btn">L</button>
+        </div>
+        <div class="hang3">
+            <button class="btn">Z</button>
+            <button class="btn">X</button>
+            <button class="btn">C</button>
+            <button class="btn">V</button>
+            <button class="btn">B</button>
+            <button class="btn">N</button>
+            <button class="btn">M</button>
+            <button class="btn" id="backspace">←</button>
+            <button class="btn" id="submit">提交喵</button>
+    </div>
+<div class="bangzhu">
+    <button class="bangzhu" id="help">我是笨笨小哈基米，<br>想要帮助喵</button>
+</div>
+<script src="./main.js"></script>
+</body>
+    <script src="{% static 'main.js' %}"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            fetch('/wordle-answer/')
+                .then(response => response.json())
+                .then(data => {
+                    console.log(data);  
+                    if (data.answer) {
+                        window.wordleAnswer = data.answer; 
+                    }
+                })
+                .catch(error => {
+                    console.error('出错了喵:', error);
+                });
+        });
+    </script>
+</body>
+</html>

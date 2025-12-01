@@ -1,0 +1,135 @@
+html {
+  font-size: 16px; 
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: inherit;
+  margin: 0;
+  padding: 0;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+  justify-content: flex-start; 
+  padding: 20px;
+}
+.li {
+  font-size: 1rem;
+  font-weight: 700; 
+  margin-bottom: 0.25rem;
+  display: flex; 
+  align-items: center;
+  margin-left: 42%;
+}
+input[type="text"] {
+  width: 4rem; 
+  height: 4rem; 
+  border: 2px solid #ccc; 
+  border-radius: 0.25rem; 
+  font-family: "Helvetica", "Arial", sans-serif; 
+  font-size: 2rem; 
+  font-weight: 700; 
+  text-align: center; 
+  padding: 0;
+  box-sizing: border-box; 
+}
+.jianpan {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem; 
+  padding: 2.5rem;
+  margin-top: 2rem; 
+}
+.hang1, .hang2, .hang3 {
+  display: flex;
+  gap: 0.25rem; 
+  justify-content: center; 
+}
+.btn {
+  font-family: Helvetica, Arial, sans-serif; 
+  border: none; 
+  border-radius: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+.hang1 .btn {
+  margin-top: 2rem;
+  font-size: 1.25rem; 
+  font-weight: 700;
+  width: 2.5rem;
+  height: 3.5rem;
+}
+.hang2 .btn {
+  margin-top: 0.25rem;
+  font-size: 1.25rem;
+  font-weight: 700; 
+  width: 2.5rem; 
+  height: 3.5rem; 
+}
+.hang3 .btn {
+  margin-top: 0.25rem;
+  font-size: 1.25rem; 
+  font-weight: 700; 
+  width: 2.5rem; 
+  height: 3.5rem; 
+}
+.hang1 .btn, .hang2 .btn, .hang3 .btn {
+  background-color: #ccc; 
+  color: #333;
+}
+#backspace {
+  width: 2.5rem;
+  height: 3.5rem;
+  background-color: #f44336; 
+  color: white; 
+}
+.bangzhu{
+  position: fixed; 
+  right: 20px;
+  top: 300px;
+  color: rgb(4, 221, 18);
+  z-index: 100; 
+}
+#submit {
+  height: 3.5rem;
+  width: 10rem;
+  background-color: #f44336; 
+  color: white; 
+}
+.btn:hover {
+  opacity: 0.9;
+}
+input[type="text"]:focus {
+  outline: none;
+  border-color: #666; 
+}
+.diyihang, .dierhang, .disanhang, .disihang, .diwuhang, .diliuhang {
+  display: flex;
+  gap: 0.5rem; 
+  justify-content: center; 
+  margin-bottom: 1rem; 
+}
+.input-correct {
+  border: 2px solid #4CAF50 !important;
+  background-color: #2e7d32; 
+  color: #fff;
+}
+.input-present {
+  border: 2px solid #FFC107 !important;
+  background-color: #ffd54f;  
+  color: #333;
+}
+.input-absent {
+  border: 2px solid #444 !important;
+  background-color: #555; 
+  color: #fff;
+}
+input[disabled] {
+  opacity: 0.9;
+  cursor: not-allowed;
+}
